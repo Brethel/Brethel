@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <title>Free software. Questionable fuel.</title>
+  <rect width="1200" height="400" fill="#080705"/>
+  <rect x="20" y="20" width="1160" height="360" fill="none" stroke="#654500" stroke-width="2"/>
+  <g font-family="DejaVu Sans Mono,monospace" text-anchor="middle" fill="#FFB000">
+    <text x="600" y="92" font-size="24" letter-spacing="3">BRETHEL // OPEN SOURCE</text>
+    <text x="600" y="170" font-size="58" font-weight="bold">FREE SOFTWARE.</text>
+    <text x="600" y="241" font-size="58" font-weight="bold">QUESTIONABLE FUEL.</text>
+    <text x="600" y="297" font-size="24">LESS BLOAT. MORE ENGINEERING.</text>
+    <text x="600" y="341" font-size="20" fill="#B47A00">INSERT BEER TO CONTINUE... _</text>
+  </g>
+</svg>

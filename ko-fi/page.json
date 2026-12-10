@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "pageVersion": "1.0.0",
+  "platform": "ko-fi",
+  "username": "brethel",
+  "url": "https://ko-fi.com/brethel",
+  "profile": {
+    "displayName": "Brethel",
+    "tagline": "Old-school engineering. New-school problems.",
+    "biography": "content/biography.md",
+    "avatar": "assets/avatar.png",
+    "cover": "assets/cover.png",
+    "accentColor": "#FFB000"
+  },
+  "support": {
+    "metaphor": "beer",
+    "currency": "USD",
+    "unitPrice": 5,
+    "thankYouMessage": "content/thank-you.md",
+    "goal": {
+      "title": "Development Fuel Fund",
+      "amount": 150,
+      "description": "content/funding-goal.md"
+    }
+  },
+  "welcomePost": {
+    "content": "content/welcome-post.md",
+    "image": "assets/welcome-post.png",
+    "pinned": true,
+    "visibility": "public"
+  },
+  "socialPreview": {
+    "image": "assets/social-preview.png",
+    "description": "content/social-preview.md"
+  },
+  "links": {
+    "github": "https://github.com/Brethel",
+    "bubo": "https://github.com/Brethel/bubo-memory",
+    "photon": "https://github.com/Brethel/pi-photon-hierarchical-memory"
+  }
+}

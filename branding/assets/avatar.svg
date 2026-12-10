@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Brethel avatar</title>
+  <rect width="512" height="512" fill="#080705"/>
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#654500" stroke-width="3"/>
+  <text x="256" y="307" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="132" font-weight="bold" fill="#FFB000">&gt;B_</text>
+</svg>

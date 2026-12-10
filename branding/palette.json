@@ -1,0 +1,22 @@
+{
+  "name": "Phosphor Amber",
+  "version": "1.0.0",
+  "colors": {
+    "background": "#080705",
+    "primary": "#FFB000",
+    "highlight": "#FFCC66",
+    "secondary": "#B47A00",
+    "border": "#654500",
+    "surface": "#1A1205"
+  },
+  "typography": {
+    "display": "VT323",
+    "body": "IBM Plex Mono",
+    "fallback": "monospace"
+  },
+  "effects": {
+    "scanlineOpacity": 0.03,
+    "animatedFlicker": false,
+    "screenDistortion": false
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <title>Brethel terminal mark</title>
+  <rect width="320" height="120" fill="#080705"/>
+  <text x="160" y="82" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="70" font-weight="bold" fill="#FFB000">&gt;B_</text>
+</svg>

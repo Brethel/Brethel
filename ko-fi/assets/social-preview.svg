@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <title>Free software. Questionable fuel.</title>
+  <rect width="600" height="300" fill="#080705"/>
+  <g font-family="DejaVu Sans Mono,monospace" fill="#FFB000" text-anchor="middle">
+    <text x="300" y="64" font-size="18" letter-spacing="3">BRETHEL</text>
+    <text x="300" y="120" font-size="38" font-weight="bold">FREE SOFTWARE.</text>
+    <text x="300" y="169" font-size="38" font-weight="bold">QUESTIONABLE FUEL.</text>
+    <path d="M65 200H535" stroke="#654500"/>
+    <text x="300" y="245" font-size="20">KO-FI.COM/BRETHEL_</text>
+  </g>
+</svg>

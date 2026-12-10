@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <title>Brethel system status</title>
+  <rect width="1080" height="1080" fill="#080705"/>
+  <rect x="40" y="40" width="1000" height="1000" fill="none" stroke="#654500" stroke-width="3"/>
+  <g font-family="DejaVu Sans Mono,monospace" fill="#FFB000">
+    <text x="95" y="180" font-size="52" font-weight="bold">SYSTEM STATUS</text>
+    <path d="M95 220H985M95 790H985" stroke="#654500" stroke-width="3"/>
+    <g font-size="34">
+      <text x="95" y="340">OPEN SOURCE ........ ACTIVE</text>
+      <text x="95" y="440">ENGINEERING .... OPERATIONAL</text>
+      <text x="95" y="540">BLOATWARE ......... REJECTED</text>
+      <text x="95" y="640">TOKEN RESERVES .... DEPLETING</text>
+      <text x="95" y="740">BEER RESERVES ...... CRITICAL</text>
+    </g>
+    <text x="95" y="900" font-size="38" font-weight="bold">INSERT BEER TO CONTINUE... _</text>
+    <text x="95" y="962" font-size="22" fill="#B47A00">BRETHEL // OPEN SOURCE</text>
+  </g>
+</svg>
